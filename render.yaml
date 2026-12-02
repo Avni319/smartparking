@@ -1,0 +1,18 @@
+# Render Blueprint: Render reads this file and creates the backend web service for you.
+# Dashboard > New > Blueprint > pick this GitHub repo.
+services:
+  - type: web
+    name: smartparking-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      # Your Vercel address, e.g. https://smartparking.vercel.app  (set it in the Render dashboard)
+      - key: ALLOWED_ORIGINS
+        sync: false
