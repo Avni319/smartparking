@@ -4,9 +4,9 @@ export const metadata = { title: "About | ParkSense" };
 
 const TEAM = [
   ["Avni Gupta", "2024btech215"],
-  ["Chailsi Jain", "2024btech133"],
-  ["Nehal Khandelwal", "2024btech100"],
-  ["Roshan Jangir", "2024btech147"],
+  ["Mayank Gautam", "2024btech001"],
+  ["Gourang Tak", "2024btech090"],
+  ["Arjun Singh Tanwar", "2024btech018"],
 ];
 
 const STACK = [
