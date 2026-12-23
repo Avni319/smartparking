@@ -44,7 +44,6 @@ export default function Sidebar() {
 
         <div className="sidebar-foot">
           <BackendStatus />
-          <p>B.Tech CSE · IET JK Lakshmipat University</p>
         </div>
       </aside>
       {open && <div className="scrim" onClick={() => setOpen(false)} />}

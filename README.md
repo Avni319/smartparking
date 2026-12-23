@@ -144,7 +144,6 @@ smartparking/
 Real-life photos are from Wikimedia Commons under Creative Commons licences, see
 [docs/PHOTO_CREDITS.md](docs/PHOTO_CREDITS.md).
 
-## Team
+## Author
 
-Avni Gupta (2024btech215), Mayank Gautam (2024btech001), Gourang Tak (2024btech090),
-Arjun Singh Tanwar (2024btech018), B.Tech CSE, IET JK Lakshmipat University.
+Avni Gupta (individual project).
